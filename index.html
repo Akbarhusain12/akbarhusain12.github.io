@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Akbar Husain | AI Engineer & Product Builder</title>
+    <meta
+      name="description"
+      content="Akbar Husain - AI Engineer specializing in production AI systems, custom LLM observability, agentic RAG architectures, and scalable async backends."
+    />
+    <meta property="og:title" content="Akbar Husain | AI Engineer & Product Builder" />
+    <meta
+      property="og:description"
+      content="Production AI systems, custom LLM observability, agentic RAG architectures, and scalable async backends."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://akbarhusain12.github.io/akbar_portfolio/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -116,12 +127,6 @@
         grid-template-columns: 1fr;
         gap: 2.25rem;
       }
-      .contact-form-grid {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 0.8125rem;
-      }
-
       /* ── UTILITIES ── */
       .gt {
         background: linear-gradient(95deg, var(--or), var(--orL));
@@ -1095,9 +1100,6 @@
 
       /* ── RESPONSIVE (min-width media queries) ── */
       @media (min-width: 480px) {
-        .contact-form-grid {
-          grid-template-columns: 1fr 1fr;
-        }
       }
 
       @media (min-width: 580px) {
@@ -1207,9 +1209,10 @@
         >
         <div class="navlks">
           <a class="nl on" href="#hero">Home</a>
+          <a class="nl" href="#projects">Projects</a>
           <a class="nl" href="#skills">Skills</a>
           <a class="nl" href="#experience">Experience</a>
-          <a class="nl" href="#projects">Projects</a>
+          <a class="nl" href="#education">Education</a>
           <a class="nl" href="#contact">Contact</a>
           <!-- <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">☀️</button> -->
           <a
@@ -1234,6 +1237,11 @@
           >Home</a
         >
         <a
+          href="#projects"
+          onclick="document.getElementById('mm').classList.remove('op')"
+          >Projects</a
+        >
+        <a
           href="#skills"
           onclick="document.getElementById('mm').classList.remove('op')"
           >Skills</a
@@ -1244,9 +1252,9 @@
           >Experience</a
         >
         <a
-          href="#projects"
+          href="#education"
           onclick="document.getElementById('mm').classList.remove('op')"
-          >Projects</a
+          >Education</a
         >
         <a
           href="#contact"
@@ -1567,7 +1575,7 @@
               </p>
             </div>
             <a
-              href="http://www.sellmize.me/"
+              href="https://www.sellmize.me/"
               target="_blank"
               class="bo"
               style="font-size: 0.8rem; padding: 9px 20px"
@@ -2110,9 +2118,9 @@
                 style="
                   background: linear-gradient(
                     135deg,
-                    #f5e8e0 0%,
-                    #f0e0ef 50%,
-                    #e0e8f5 100%
+                    #f8e2d5 0%,
+                    #f1ddd2 50%,
+                    #ead1c3 100%
                   );
                 "
               >
@@ -2219,9 +2227,9 @@
                 style="
                   background: linear-gradient(
                     135deg,
-                    #e0f5e8 0%,
-                    #e8f5e0 50%,
-                    #f5e8e0 100%
+                    #f4e8d8 0%,
+                    #f7dfc7 50%,
+                    #f0d4c5 100%
                   );
                 "
               >
@@ -2235,19 +2243,19 @@
                   "
                 >
                   <div style="display: flex; gap: 10px; align-items: center">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--or)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/>
                       <polyline points="17 18 23 18 23 12"/>
                     </svg>
                     <div
                       style="
-                        background: rgba(34, 197, 94, 0.15);
-                        border: 1px solid rgba(34, 197, 94, 0.3);
+                        background: rgba(139, 37, 0, 0.1);
+                        border: 1px solid rgba(139, 37, 0, 0.24);
                         border-radius: 6px;
                         padding: 4px 10px;
                         font-size: 0.75rem;
                         font-weight: 700;
-                        color: #16a34a;
+                        color: var(--or);
                       "
                     >
                       95% Accuracy
@@ -2256,7 +2264,7 @@
                   <div
                     style="
                       font-size: 0.7rem;
-                      color: rgba(22, 163, 74, 0.8);
+                      color: var(--orL);
                       letter-spacing: 0.1em;
                       text-transform: uppercase;
                     "
@@ -2267,9 +2275,9 @@
                 <div
                   class="pbadge"
                   style="
-                    background: rgba(34, 197, 94, 0.12);
-                    border: 1px solid rgba(34, 197, 94, 0.25);
-                    color: #16a34a;
+                    background: rgba(139, 37, 0, 0.08);
+                    border: 1px solid rgba(139, 37, 0, 0.2);
+                    color: var(--or);
                   "
                 >
                   Predictive ML
@@ -2321,9 +2329,9 @@
                 style="
                   background: linear-gradient(
                     135deg,
-                    #e0e8f5 0%,
-                    #e8e8f5 50%,
-                    #f5e8e0 100%
+                    #eadfd8 0%,
+                    #f1e2d8 50%,
+                    #f5d7c5 100%
                   );
                 "
               >
@@ -2342,14 +2350,14 @@
                         width: 32px;
                         height: 32px;
                         border-radius: 8px;
-                        background: rgba(59, 130, 246, 0.2);
-                        border: 1px solid rgba(59, 130, 246, 0.3);
+                        background: rgba(139, 37, 0, 0.1);
+                        border: 1px solid rgba(139, 37, 0, 0.24);
                         display: flex;
                         align-items: center;
                         justify-content: center;
                               "
                             >
-                              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--or)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
                               </svg>
                             </div>
@@ -2389,14 +2397,14 @@
                                 width: 32px;
                                 height: 32px;
                                 border-radius: 8px;
-                                background: rgba(34, 197, 94, 0.15);
-                                border: 1px solid rgba(34, 197, 94, 0.3);
+                                background: rgba(139, 37, 0, 0.1);
+                                border: 1px solid rgba(139, 37, 0, 0.24);
                                 display: flex;
                                 align-items: center;
                                 justify-content: center;
                                 font-size: 0.7rem;
                                 font-weight: 700;
-                                color: #16a34a;
+                                color: var(--or);
                               "
                             >
                               ✓
@@ -2405,7 +2413,7 @@
                           <div
                             style="
                               font-size: 0.68rem;
-                              color: rgba(37, 99, 235, 0.8);
+                              color: var(--orL);
                               letter-spacing: 0.1em;
                               text-transform: uppercase;
                             "
@@ -2416,9 +2424,9 @@
                         <div
                           class="pbadge"
                           style="
-                            background: rgba(96, 165, 250, 0.12);
-                            border: 1px solid rgba(96, 165, 250, 0.25);
-                            color: #2563eb;
+                            background: rgba(139, 37, 0, 0.08);
+                            border: 1px solid rgba(139, 37, 0, 0.2);
+                            color: var(--or);
                           "
                         >
                           Internship
@@ -2449,122 +2457,44 @@
                           <span class="tn">Python</span><span class="tn">n8n</span
                           ><span class="tn">ETL</span><span class="tn">Node.js</span>
                         </div>
-                        <a
-                          href="https://github.com/Akbarhusain12"
-                          target="_blank"
-                          class="bo pulse-btn"
-                          style="
-                            font-size: 0.77rem;
-                            padding: 8px 16px;
-                            width: 100%;
-                            justify-content: center;
-                          "
-                          >View Project ↗</a
-                        >
                       </div>
                     </div>
 
-            <div class="pcard anim-prj" style="transition-delay: 0.45s;">
-              <div
-                class="pthumb"
-                style="
-                  background: linear-gradient(
-                    135deg,
-                    #f5eee0 0%,
-                    #f5e8e0 50%,
-                    #f0e8e0 100%
-                  );
-                "
-              >
-                <div
-                  style="
-                    z-index: 1;
-                    display: flex;
-                    flex-direction: column;
-                    align-items: center;
-                    gap: 8px;
-                  "
-                >
+            <div class="pcard anim-prj" style="transition-delay: 0.6s;">
+              <div class="pthumb" style="background: linear-gradient(135deg, #eadfd8 0%, #e8d7d0 50%, #f5d7c5 100%);">
+                <div style="z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
                   <div style="display: flex; gap: 8px; align-items: center">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                      <polyline points="9 22 9 12 15 12 15 22"/>
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--or)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16v16H4z" />
+                      <path d="M8 8h8M8 12h8M8 16h5" />
                     </svg>
-                    <div
-                      style="
-                        background: rgba(251, 191, 36, 0.12);
-                        border: 1px solid rgba(251, 191, 36, 0.28);
-                        border-radius: 6px;
-                        padding: 4px 10px;
-                        font-size: 0.75rem;
-                        font-weight: 700;
-                        color: #b45309;
-                      "
-                    >
-                      R² = 0.82
+                    <div style="background: rgba(139, 37, 0, 0.1); border: 1px solid rgba(139, 37, 0, 0.24); border-radius: 6px; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; color: var(--or);">
+                      12 Courses
                     </div>
                   </div>
-                  <div
-                    style="
-                      font-size: 0.68rem;
-                      color: rgba(180, 83, 9, 0.8);
-                      letter-spacing: 0.1em;
-                      text-transform: uppercase;
-                    "
-                  >
-                    Regression · Prediction
+                  <div style="font-size: 0.68rem; color: var(--orL); letter-spacing: 0.1em; text-transform: uppercase;">
+                    AI · Evaluation · Automation
                   </div>
                 </div>
-                <div
-                  class="pbadge"
-                  style="
-                    background: rgba(251, 191, 36, 0.1);
-                    border: 1px solid rgba(251, 191, 36, 0.2);
-                    color: #b45309;
-                  "
-                >
-                  Real Estate ML
+                <div class="pbadge" style="background: rgba(139, 37, 0, 0.08); border: 1px solid rgba(139, 37, 0, 0.2); color: var(--or);">
+                  Production Platform
                 </div>
               </div>
               <div style="padding: 20px">
-                <h3
-                  style="
-                    font-size: 1.05rem;
-                    font-weight: 800;
-                    margin-bottom: 8px;
-                  "
-                >
-                  Bangalore House Prediction
+                <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 8px;">
+                  ArivuPro ExamApp
                 </h3>
-                <p
-                  style="
-                    color: var(--mut);
-                    font-size: 0.82rem;
-                    line-height: 1.55;
-                    margin-bottom: 14px;
-                  "
-                >
-                  Regression ML model with advanced feature engineering +
-                  interactive Flask app for real-time pricing.
+                <p style="color: var(--mut); font-size: 0.82rem; line-height: 1.55; margin-bottom: 14px;">
+                  Production AI platform for 12 supported professional courses
+                  (CA, CS, CMA, ACCA), using multi-LLM orchestration with
+                  automatic fallback routing, course-specific scoring guardrails
+                  and prompt execution rules, custom LLM observability, latency
+                  tracking, and error monitoring pipelines. Celery & Redis async
+                  background evaluation pipeline (90–120s response time).
                 </p>
-                <div style="margin-bottom: 16px">
-                  <span class="tn">Python</span
-                  ><span class="tn">Regression</span
-                  ><span class="tn">Feature Eng.</span
-                  ><span class="tn">Flask</span>
+                <div>
+                  <span class="tn">Django REST</span><span class="tn">React</span><span class="tn">Celery</span><span class="tn">Redis</span><span class="tn">Claude</span><span class="tn">Gemini</span><span class="tn">Supabase</span>
                 </div>
-                <a
-                  href="https://github.com/Akbarhusain12/Bangalore_house_prediction"
-                  target="_blank"
-                  class="bo pulse-btn"
-                  style="
-                    font-size: 0.77rem;
-                    padding: 8px 16px;
-                    width: 100%;
-                    justify-content: center;
-                  "
-                  >View Project ↗</a
-                >
               </div>
             </div>
 
@@ -2663,10 +2593,10 @@
                 letter-spacing: -0.01em;
               "
             >
-              Machine Learning
+              AI & Agentic Systems
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Scikit-learn</span><span class="stag">TensorFlow</span><span class="stag">Keras</span><span class="stag">CNNs</span><span class="stag">ResNet50</span><span class="stag">Classification</span><span class="stag">Clustering</span><span class="stag">ANN</span>
+              <span class="stag">Agentic Workflows (LangGraph)</span><span class="stag">Agentic RAG</span><span class="stag">Multi-LLM Orchestration</span><span class="stag">Custom LLM Observability</span><span class="stag">Guardrails</span><span class="stag">LangChain</span><span class="stag">ChromaDB</span><span class="stag">ResNet50</span><span class="stag">TensorFlow</span><span class="stag">Scikit-learn</span>
             </div>
           </div>
           <div class="skcard anim-sk" style="transition-delay: 0.08s;">
@@ -2683,10 +2613,10 @@
                 letter-spacing: -0.01em;
               "
             >
-              Backend Dev
+              Backend & Async Infra
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Python</span><span class="stag">Flask</span><span class="stag">REST APIs</span><span class="stag">n8n</span><span class="stag">ETL</span><span class="stag">PostgreSQL</span><span class="stag">MongoDB</span><span class="stag">MySQL</span><span class="stag">FastAPI</span><span class="stag">Django</span><span class="stag">Celery</span><span class="stag">Redis</span>
+              <span class="stag">Python</span><span class="stag">FastAPI</span><span class="stag">Django REST Framework</span><span class="stag">Celery</span><span class="stag">Redis</span><span class="stag">REST APIs</span><span class="stag">System Architecture</span>
             </div>
           </div>
           <div class="skcard anim-sk" style="transition-delay: 0.16s;">
@@ -2704,10 +2634,10 @@
                 letter-spacing: -0.01em;
               "
             >
-              AI & NLP
+              Data & Automation
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">LLMs</span><span class="stag">Groq API</span><span class="stag">LangChain</span><span class="stag">ChromaDB</span><span class="stag">RAG</span><span class="stag">spaCy</span><span class="stag">NLTK</span><span class="stag">Gemini</span><span class="stag">Anthropic Claude</span><span class="stag">Google Gemini</span><span class="stag">Agentic Workflows</span><span class="stag">NLTK VADER</span><span class="stag">Sentiment Analysis</span>
+              <span class="stag">PostgreSQL</span><span class="stag">MongoDB</span><span class="stag">Supabase</span><span class="stag">n8n Workflows</span><span class="stag">ETL Pipelines</span><span class="stag">Pandas</span><span class="stag">NumPy</span>
             </div>
           </div>
           <div class="skcard anim-sk" style="transition-delay: 0.24s;">
@@ -2725,13 +2655,13 @@
                 letter-spacing: -0.01em;
               "
             >
-              Data Engineering
+              Cloud & Tools
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Pandas</span><span class="stag">NumPy</span><span class="stag">Prophet</span><span class="stag">Matplotlib</span><span class="stag">Seaborn</span><span class="stag">Plotly</span><span class="stag">Power BI</span><span class="stag">SQL</span><span class="stag">Chart.js</span><span class="stag">ETL Pipelines</span><span class="stag">Data Analysis</span>
+              <span class="stag">Docker</span><span class="stag">Railway</span><span class="stag">Vercel</span><span class="stag">Git/GitHub</span><span class="stag">ReportLab</span><span class="stag">Postman</span>
             </div>
           </div>
-          <div class="skcard anim-sk wide" style="transition-delay: 0.32s;">
+          <div class="skcard anim-sk wide" style="display: none; transition-delay: 0.32s;">
             <div class="skico">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--or)">
                 <circle cx="9" cy="21" r="1"/>
@@ -2753,7 +2683,7 @@
               <span class="stag">Recommendation Systems</span><span class="stag">Sentiment Analysis</span><span class="stag">Visual Search</span><span class="stag">Customer Analytics</span><span class="stag">Churn Prediction</span><span class="stag">Amazon Seller Ops</span><span class="stag">Inventory Forecasting</span><span class="stag">Flipkart Marketplace</span><span class="stag">E-Commerce AI</span>
             </div>
           </div>
-          <div class="skcard anim-sk wide" style="transition-delay: 0.40s;">
+          <div class="skcard anim-sk wide" style="display: none; transition-delay: 0.40s;">
             <div class="skico">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--or)">
                 <circle cx="12" cy="12" r="3"/>
@@ -2876,25 +2806,44 @@
               "
             >
               <div class="bul">
-                Architected and shipped a production AI exam evaluation
-                platform end-to-end — Django REST backend, React frontend,
-                Supabase S3 storage, deployed on Railway + Vercel.
+                Architected and shipped a production-grade AI exam evaluation
+                platform end-to-end using Django REST, React, Supabase S3
+                storage, Railway, and Vercel.
               </div>
               <div class="bul">
-                Integrated Anthropic Claude Sonnet and Google Gemini with prompt
-                caching, retry logic, and fallback chains.
+                Rebuilt the grading engine for 12 supported professional
+                courses (CA, CS, CMA, ACCA) with multi-LLM orchestration with
+                automatic fallback routing.
               </div>
               <div class="bul">
-                Engineered a Celery async pipeline to resolve 90–120s AI
-                evaluations within Railway’s 30s HTTP timeout.
+                Authored expert-reviewed grading rubrics and course-specific
+                scoring guardrails and prompt execution rules for CS Executive
+                and CMA Final/Intermediate papers.
               </div>
               <div class="bul">
-                Built AI-powered question bank and paper generator using
-                ReportLab PDF output with ICAI/ICSI/ICMAI/ACCA scoring rules.
+                Engineered a Celery & Redis async background evaluation pipeline
+                (90–120s response time) with retry handling, graceful failures,
+                confidence indicators, and real-time error monitoring.
               </div>
               <div class="bul">
-                Automated manual workflows using n8n, reducing time and cost
-                while improving operational productivity.
+                Built custom LLM observability, latency tracking, and error
+                monitoring pipelines for production evaluation workflows.
+              </div>
+              <div class="bul">
+                Built AI-powered practice-paper generation and downloadable PDF
+                reports with ReportLab, supporting syllabus-aware question banks
+                and professional-course scoring rules.
+              </div>
+              <div class="bul">
+                Strengthened platform security and reliability with private,
+                time-limited answer-script storage, tiered rate limiting,
+                upload recovery, browser security policies, and duplicate-paper
+                safeguards.
+              </div>
+              <div class="bul">
+                Built and deployed nine n8n automations across SEO, local
+                marketing, reputation monitoring, school lead generation, and
+                academic operations, reducing repetitive manual work.
               </div>
             </div>
           </div>
@@ -3378,168 +3327,77 @@
                 >
               </div>
             </div>
-            <div class="card" style="padding: 22px">
-              <div
-                style="
-                  font-size: 0.68rem;
-                  color: var(--dim);
-                  text-transform: uppercase;
-                  letter-spacing: 0.08em;
-                  margin-bottom: 14px;
-                "
-              >
-                Connect
-              </div>
-              <div style="display: flex; gap: 9px; flex-wrap: wrap">
-                <a
-                  href="https://www.linkedin.com/in/akbar-kadiwala"
-                  target="_blank"
-                  class="soc pulse-btn"
-                  style="
-                    width: auto;
-                    padding: 0 15px;
-                    gap: 6px;
-                    font-size: 0.78rem;
-                    font-weight: 700;
-                  "
-                  ><span>in</span> LinkedIn</a
-                >
-                <a
-                  href="https://github.com/Akbarhusain12"
-                  target="_blank"
-                  class="soc pulse-btn"
-                  style="
-                    width: auto;
-                    padding: 0 15px;
-                    gap: 6px;
-                    font-size: 0.78rem;
-                    font-weight: 700;
-                  "
-                  ><svg
-                    width="13"
-                    height="13"
-                    viewBox="0 0 24 24"
-                    fill="currentColor"
-                  >
-                    <path
-                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"
-                    />
-                  </svg>
-                  GitHub</a
-                >
-                <a
-                  href="https://www.kaggle.com/akbarhusain12"
-                  target="_blank"
-                  class="soc pulse-btn"
-                  style="
-                    width: auto;
-                    padding: 0 15px;
-                    font-size: 0.78rem;
-                    font-weight: 700;
-                  "
-                  >K Kaggle</a
-                >
-              </div>
-            </div>
           </div>
 
-          <div class="card fu2" style="padding: 36px">
+          <div
+            class="card fu2"
+            style="
+              padding: 36px;
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+              min-height: 100%;
+            "
+          >
             <h3
               style="font-size: 1.15rem; font-weight: 800; margin-bottom: 24px"
             >
-              Send a Message
+              Let’s Connect
             </h3>
-            <div style="display: flex; flex-direction: column; gap: 15px">
-              <div class="contact-form-grid">
-                <div>
-                  <label
-                    style="
-                      display: block;
-                      font-size: 0.68rem;
-                      color: var(--dim);
-                      margin-bottom: 7px;
-                      text-transform: uppercase;
-                      letter-spacing: 0.07em;
-                    "
-                    >Name</label
-                  ><input type="text" placeholder="Your name" class="inp" />
-                </div>
-                <div>
-                  <label
-                    style="
-                      display: block;
-                      font-size: 0.68rem;
-                      color: var(--dim);
-                      margin-bottom: 7px;
-                      text-transform: uppercase;
-                      letter-spacing: 0.07em;
-                    "
-                    >Email</label
-                  ><input
-                    type="email"
-                    placeholder="you@company.com"
-                    class="inp"
-                  />
-                </div>
-              </div>
-              <div>
-                <label
-                  style="
-                    display: block;
-                    font-size: 0.68rem;
-                    color: var(--dim);
-                    margin-bottom: 7px;
-                    text-transform: uppercase;
-                    letter-spacing: 0.07em;
-                  "
-                  >Subject</label
-                ><input
-                  type="text"
-                  placeholder="Hiring · Collaboration · Project inquiry"
-                  class="inp"
-                />
-              </div>
-              <div>
-                <label
-                  style="
-                    display: block;
-                    font-size: 0.68rem;
-                    color: var(--dim);
-                    margin-bottom: 7px;
-                    text-transform: uppercase;
-                    letter-spacing: 0.07em;
-                  "
-                  >Message</label
-                ><textarea
-                  rows="4"
-                  placeholder="Tell me about the opportunity or idea…"
-                  class="inp"
-                  style="resize: vertical; min-height: 108px"
-                ></textarea>
-              </div>
-              <button
-                class="bp pulse-btn"
+            <p
+              style="
+                color: var(--mut);
+                font-size: 0.92rem;
+                line-height: 1.7;
+                margin-bottom: 28px;
+              "
+            >
+              Have an AI product, automation challenge, or full-time
+              opportunity in mind? Reach out directly and I’ll get back to you.
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 12px">
+              <a
+                href="mailto:akbarhusainkadiwala32@gmail.com"
+                class="bo pulse-btn"
                 style="
-                  width: 100%;
-                  justify-content: center;
-                  padding: 15px;
-                  border: none;
-                  cursor: pointer;
-                "
-                onclick="
-                  this.textContent = '✓ Message Sent!';
-                  this.style.background =
-                    'linear-gradient(135deg,#16a34a,#22c55e)';
-                  this.style.boxShadow = '0 4px 24px rgba(34,197,94,.4)';
-                  setTimeout(() => {
-                    this.textContent = 'Send Message →';
-                    this.style.background = '';
-                    this.style.boxShadow = '';
-                  }, 3000);
+                  justify-content: flex-start;
+                  gap: 12px;
+                  padding: 16px 18px;
+                  font-size: 0.84rem;
+                  word-break: break-word;
                 "
               >
-                Send Message →
-              </button>
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                akbarhusainkadiwala32@gmail.com
+              </a>
+              <a
+                href="https://www.linkedin.com/in/akbar-kadiwala"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bp pulse-btn"
+                style="
+                  justify-content: flex-start;
+                  gap: 12px;
+                  padding: 16px 18px;
+                  font-size: 0.84rem;
+                "
+              >
+                <span style="font-weight: 800; font-size: 1rem">in</span>
+                Connect on LinkedIn ↗
+              </a>
             </div>
           </div>
         </div>
