@@ -6,15 +6,15 @@
     <title>Akbar Husain | AI Engineer & Product Builder</title>
     <meta
       name="description"
-      content="Akbar Husain - AI Engineer specializing in production AI systems, custom LLM observability, agentic RAG architectures, and scalable async backends."
+      content="Akbar Husain - AI Engineer and product builder specializing in production AI systems, voice-first product experiences, agentic RAG architectures, and scalable async backends."
     />
     <meta property="og:title" content="Akbar Husain | AI Engineer & Product Builder" />
     <meta
       property="og:description"
-      content="Production AI systems, custom LLM observability, agentic RAG architectures, and scalable async backends."
+      content="AI Engineer and product builder creating production AI systems and voice-first products, including Sunday Bangalore Explorer."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://akbarhusain12.github.io/akbar_portfolio/" />
+    <meta property="og:url" content="https://akbarhusain12.github.io/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -800,6 +800,175 @@
         border-radius: 6px;
         backdrop-filter: blur(8px);
       }
+      .challenge-spotlight {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 86% 16%, rgba(214, 190, 255, 0.68), transparent 24%),
+          linear-gradient(135deg, #fffef0 0%, #fffdec 54%, #f5eaff 100%);
+        border: 2px solid #24202b;
+        border-radius: 28px;
+        padding: clamp(24px, 4vw, 44px);
+        color: #17151b;
+        box-shadow: 8px 10px 0 rgba(36, 32, 43, 0.1);
+        min-height: 390px;
+      }
+      .challenge-spotlight::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: repeating-linear-gradient(
+          90deg,
+          transparent 0,
+          transparent 0 38px,
+          rgba(36, 32, 43, 0.045) 39px
+        );
+        pointer-events: none;
+      }
+      .challenge-kicker {
+        position: relative;
+        z-index: 1;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: #5e4a9d;
+        font-size: 0.7rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .challenge-kicker::before {
+        content: "✦";
+        color: #8d5cff;
+        font-size: 0.8rem;
+      }
+      .challenge-spotlight h3 {
+        position: relative;
+        z-index: 1;
+        max-width: 700px;
+        margin: 14px 0 12px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(1.7rem, 4vw, 2.7rem);
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+      .challenge-spotlight p {
+        position: relative;
+        z-index: 1;
+        max-width: 720px;
+        color: #514a58;
+        font-size: 0.95rem;
+        line-height: 1.7;
+        max-width: 610px;
+      }
+      .challenge-tools,
+      .challenge-prompts {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+      }
+      .challenge-tool,
+      .challenge-prompt {
+        border: 1px solid rgba(36, 32, 43, 0.2);
+        border-radius: 999px;
+        padding: 7px 12px;
+        color: #2b2634;
+        font-size: 0.72rem;
+        font-weight: 600;
+      }
+      .challenge-tool {
+        background: rgba(194, 164, 255, 0.35);
+      }
+      .challenge-prompt {
+        background: rgba(255, 255, 255, 0.62);
+        font-style: italic;
+      }
+      .challenge-actions {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 26px;
+      }
+      .challenge-actions a {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        border-radius: 10px;
+        padding: 11px 16px;
+        font-size: 0.78rem;
+        font-weight: 800;
+        text-decoration: none;
+      }
+      .challenge-primary {
+        background: #e7caff;
+        border: 2px solid #24202b;
+        color: #17151b;
+      }
+      .challenge-wave {
+        position: absolute;
+        right: 7%;
+        bottom: 42px;
+        z-index: 0;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        width: min(38%, 280px);
+        height: 84px;
+        transform: rotate(-7deg);
+        opacity: 0.82;
+      }
+      .challenge-wave span {
+        flex: 1;
+        min-width: 3px;
+        height: var(--wave-height);
+        border-radius: 999px;
+        background: #8261d7;
+      }
+      .challenge-orbit {
+        position: absolute;
+        right: 5%;
+        top: 28px;
+        z-index: 0;
+        width: 145px;
+        height: 145px;
+        border: 1px dashed rgba(94, 74, 157, 0.4);
+        border-radius: 50%;
+      }
+      .challenge-orbit::after {
+        content: "speak • shape • ship";
+        position: absolute;
+        inset: 20px -35px;
+        color: #8b75b8;
+        font-size: 0.64rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        transform: rotate(28deg);
+      }
+      @media (max-width: 700px) {
+        .challenge-spotlight {
+          min-height: 0;
+          padding-bottom: 150px;
+        }
+        .challenge-wave {
+          right: 9%;
+          bottom: 28px;
+          width: 58%;
+        }
+        .challenge-orbit {
+          right: -24px;
+          top: 24px;
+          width: 110px;
+          height: 110px;
+        }
+        .challenge-orbit::after {
+          font-size: 0.52rem;
+        }
+      }
 
       /* mini chart inside project card */
       .minibars {
@@ -1550,7 +1719,85 @@
 
         <section id="projects" class="sec anim-sec">
       <div class="si">
-        <div class="fu" style="margin-bottom: 56px">
+            <div class="challenge-spotlight fu" style="margin-bottom: 56px;">
+              <div class="challenge-orbit" aria-hidden="true"></div>
+              <div class="challenge-wave" aria-hidden="true">
+                <span style="--wave-height: 18px"></span>
+                <span style="--wave-height: 38px"></span>
+                <span style="--wave-height: 60px"></span>
+                <span style="--wave-height: 30px"></span>
+                <span style="--wave-height: 72px"></span>
+                <span style="--wave-height: 44px"></span>
+                <span style="--wave-height: 24px"></span>
+                <span style="--wave-height: 56px"></span>
+                <span style="--wave-height: 34px"></span>
+                <span style="--wave-height: 66px"></span>
+              </div>
+              <div class="challenge-kicker">Wispr Flow × Emergent Challenge Build</div>
+              <h3>Don’t type the plan.<br /><em>Just speak it into shape.</em></h3>
+              <p>
+                Sunday Bangalore Explorer is a mobile day-trip product shaped
+                from a natural-language idea into a working experience:
+                describe the weekend problem, refine the details, and get one
+                confident Sunday plan instead of an endless list of places.
+              </p>
+              <div class="challenge-tools">
+                <span class="challenge-tool">Built with Wispr Flow</span>
+                <span class="challenge-tool">Built with Emergent</span>
+                <span class="challenge-tool">React Native</span>
+                <span class="challenge-tool">FastAPI</span>
+                <span class="challenge-tool">MongoDB</span>
+              </div>
+              <div class="challenge-prompts">
+                <span class="challenge-prompt">“Make it budget-friendly.”</span>
+                <span class="challenge-prompt">“Add a swap button.”</span>
+                <span class="challenge-prompt">“Personalize it by locality.”</span>
+              </div>
+              <div class="challenge-actions">
+                <a
+                  class="challenge-primary"
+                  href="https://docs.google.com/videos/d/1TFfnVcXfZTcZl8gSlB9uDnyjBZO2T1oJPkw5SH1AC_0/play?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Watch the build ↗</a>
+              </div>
+            </div>
+
+            <div id="challenge-details" class="fu" style="margin-bottom: 56px;">
+              <div class="slbl">Challenge Product</div>
+              <div
+                style="
+                  display: flex;
+                  align-items: flex-end;
+                  justify-content: space-between;
+                  flex-wrap: wrap;
+                  gap: 16px;
+                "
+              >
+                <div>
+                  <h2 class="stit">One plan. Zero planning fatigue.</h2>
+                  <p class="sdesc" style="margin-top: 12px; max-width: 720px;">
+                    Every Saturday at 6 PM, the app reveals one curated Bangalore
+                    day trip with the itinerary, cost, and transport needed to just
+                    get up and go.
+                  </p>
+                </div>
+              </div>
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+                  gap: 12px;
+                  margin-top: 24px;
+                "
+              >
+                <div class="imp"><strong style="color: var(--orL)">23</strong>&nbsp; curated destinations</div>
+                <div class="imp"><strong style="color: var(--orL)">2</strong>&nbsp; routes: bus or cab</div>
+                <div class="imp"><strong style="color: var(--orL)">1</strong>&nbsp; confident weekly pick</div>
+              </div>
+            </div>
+
+            <div class="fu" style="margin-bottom: 56px">
           <div class="slbl">★ Featured Product</div>
           <div
             style="
