@@ -6,12 +6,12 @@
     <title>Akbar Husain | AI Engineer & Product Builder</title>
     <meta
       name="description"
-      content="Akbar Husain - AI Engineer and product builder specializing in production AI systems, voice-first product experiences, agentic RAG architectures, and scalable async backends."
+      content="Akbar Husain - AI Engineer and product builder specializing in production LLM systems, agentic RAG architectures, AI automation, and scalable async backends."
     />
     <meta property="og:title" content="Akbar Husain | AI Engineer & Product Builder" />
     <meta
       property="og:description"
-      content="AI Engineer and product builder creating production AI systems and voice-first products, including Sunday Bangalore Explorer."
+      content="AI Engineer building production LLM systems, agentic workflows, and AI-powered SaaS products."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://akbarhusain12.github.io/" />
@@ -800,175 +800,6 @@
         border-radius: 6px;
         backdrop-filter: blur(8px);
       }
-      .challenge-spotlight {
-        position: relative;
-        overflow: hidden;
-        background:
-          radial-gradient(circle at 86% 16%, rgba(214, 190, 255, 0.68), transparent 24%),
-          linear-gradient(135deg, #fffef0 0%, #fffdec 54%, #f5eaff 100%);
-        border: 2px solid #24202b;
-        border-radius: 28px;
-        padding: clamp(24px, 4vw, 44px);
-        color: #17151b;
-        box-shadow: 8px 10px 0 rgba(36, 32, 43, 0.1);
-        min-height: 390px;
-      }
-      .challenge-spotlight::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: repeating-linear-gradient(
-          90deg,
-          transparent 0,
-          transparent 0 38px,
-          rgba(36, 32, 43, 0.045) 39px
-        );
-        pointer-events: none;
-      }
-      .challenge-kicker {
-        position: relative;
-        z-index: 1;
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        color: #5e4a9d;
-        font-size: 0.7rem;
-        font-weight: 800;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-      }
-      .challenge-kicker::before {
-        content: "✦";
-        color: #8d5cff;
-        font-size: 0.8rem;
-      }
-      .challenge-spotlight h3 {
-        position: relative;
-        z-index: 1;
-        max-width: 700px;
-        margin: 14px 0 12px;
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(1.7rem, 4vw, 2.7rem);
-        line-height: 1.08;
-        letter-spacing: -0.035em;
-      }
-      .challenge-spotlight p {
-        position: relative;
-        z-index: 1;
-        max-width: 720px;
-        color: #514a58;
-        font-size: 0.95rem;
-        line-height: 1.7;
-        max-width: 610px;
-      }
-      .challenge-tools,
-      .challenge-prompts {
-        position: relative;
-        z-index: 1;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        margin-top: 20px;
-      }
-      .challenge-tool,
-      .challenge-prompt {
-        border: 1px solid rgba(36, 32, 43, 0.2);
-        border-radius: 999px;
-        padding: 7px 12px;
-        color: #2b2634;
-        font-size: 0.72rem;
-        font-weight: 600;
-      }
-      .challenge-tool {
-        background: rgba(194, 164, 255, 0.35);
-      }
-      .challenge-prompt {
-        background: rgba(255, 255, 255, 0.62);
-        font-style: italic;
-      }
-      .challenge-actions {
-        position: relative;
-        z-index: 1;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 26px;
-      }
-      .challenge-actions a {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        border-radius: 10px;
-        padding: 11px 16px;
-        font-size: 0.78rem;
-        font-weight: 800;
-        text-decoration: none;
-      }
-      .challenge-primary {
-        background: #e7caff;
-        border: 2px solid #24202b;
-        color: #17151b;
-      }
-      .challenge-wave {
-        position: absolute;
-        right: 7%;
-        bottom: 42px;
-        z-index: 0;
-        display: flex;
-        align-items: center;
-        gap: 5px;
-        width: min(38%, 280px);
-        height: 84px;
-        transform: rotate(-7deg);
-        opacity: 0.82;
-      }
-      .challenge-wave span {
-        flex: 1;
-        min-width: 3px;
-        height: var(--wave-height);
-        border-radius: 999px;
-        background: #8261d7;
-      }
-      .challenge-orbit {
-        position: absolute;
-        right: 5%;
-        top: 28px;
-        z-index: 0;
-        width: 145px;
-        height: 145px;
-        border: 1px dashed rgba(94, 74, 157, 0.4);
-        border-radius: 50%;
-      }
-      .challenge-orbit::after {
-        content: "speak • shape • ship";
-        position: absolute;
-        inset: 20px -35px;
-        color: #8b75b8;
-        font-size: 0.64rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        transform: rotate(28deg);
-      }
-      @media (max-width: 700px) {
-        .challenge-spotlight {
-          min-height: 0;
-          padding-bottom: 150px;
-        }
-        .challenge-wave {
-          right: 9%;
-          bottom: 28px;
-          width: 58%;
-        }
-        .challenge-orbit {
-          right: -24px;
-          top: 24px;
-          width: 110px;
-          height: 110px;
-        }
-        .challenge-orbit::after {
-          font-size: 0.52rem;
-        }
-      }
 
       /* mini chart inside project card */
       .minibars {
@@ -976,6 +807,7 @@
         align-items: flex-end;
         gap: 3px;
         height: 48px;
+        width: 90px;
       }
       .minibar {
         flex: 1;
@@ -1359,6 +1191,11 @@
           grid-template-columns: 1fr 1.7fr;
         }
       }
+      @media (max-width: 560px) {
+        .hero-stat-sep {
+          display: none !important;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1449,13 +1286,13 @@
                 color: var(--mut);
                 font-size: 1.15rem;
                 line-height: 1.75;
-                max-width: 500px;
+                max-width: 560px;
                 margin-bottom: 38px;
                 font-weight: 400;
                 animation-delay: 0.15s;
               "
             >
-              I build AI-powered SaaS tools and automation systems that save businesses real time and money.
+              I build production LLM systems, agentic workflows, and AI&#8209;powered SaaS tools that save businesses real time and money.
             </p>
 
             <div class="h-anim"
@@ -1719,84 +1556,6 @@
 
         <section id="projects" class="sec anim-sec">
       <div class="si">
-            <div class="challenge-spotlight fu" style="margin-bottom: 56px;">
-              <div class="challenge-orbit" aria-hidden="true"></div>
-              <div class="challenge-wave" aria-hidden="true">
-                <span style="--wave-height: 18px"></span>
-                <span style="--wave-height: 38px"></span>
-                <span style="--wave-height: 60px"></span>
-                <span style="--wave-height: 30px"></span>
-                <span style="--wave-height: 72px"></span>
-                <span style="--wave-height: 44px"></span>
-                <span style="--wave-height: 24px"></span>
-                <span style="--wave-height: 56px"></span>
-                <span style="--wave-height: 34px"></span>
-                <span style="--wave-height: 66px"></span>
-              </div>
-              <div class="challenge-kicker">Wispr Flow × Emergent Challenge Build</div>
-              <h3>Don’t type the plan.<br /><em>Just speak it into shape.</em></h3>
-              <p>
-                Sunday Bangalore Explorer is a mobile day-trip product shaped
-                from a natural-language idea into a working experience:
-                describe the weekend problem, refine the details, and get one
-                confident Sunday plan instead of an endless list of places.
-              </p>
-              <div class="challenge-tools">
-                <span class="challenge-tool">Built with Wispr Flow</span>
-                <span class="challenge-tool">Built with Emergent</span>
-                <span class="challenge-tool">React Native</span>
-                <span class="challenge-tool">FastAPI</span>
-                <span class="challenge-tool">MongoDB</span>
-              </div>
-              <div class="challenge-prompts">
-                <span class="challenge-prompt">“Make it budget-friendly.”</span>
-                <span class="challenge-prompt">“Add a swap button.”</span>
-                <span class="challenge-prompt">“Personalize it by locality.”</span>
-              </div>
-              <div class="challenge-actions">
-                <a
-                  class="challenge-primary"
-                  href="https://docs.google.com/videos/d/1TFfnVcXfZTcZl8gSlB9uDnyjBZO2T1oJPkw5SH1AC_0/play?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >Watch the build ↗</a>
-              </div>
-            </div>
-
-            <div id="challenge-details" class="fu" style="margin-bottom: 56px;">
-              <div class="slbl">Challenge Product</div>
-              <div
-                style="
-                  display: flex;
-                  align-items: flex-end;
-                  justify-content: space-between;
-                  flex-wrap: wrap;
-                  gap: 16px;
-                "
-              >
-                <div>
-                  <h2 class="stit">One plan. Zero planning fatigue.</h2>
-                  <p class="sdesc" style="margin-top: 12px; max-width: 720px;">
-                    Every Saturday at 6 PM, the app reveals one curated Bangalore
-                    day trip with the itinerary, cost, and transport needed to just
-                    get up and go.
-                  </p>
-                </div>
-              </div>
-              <div
-                style="
-                  display: grid;
-                  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-                  gap: 12px;
-                  margin-top: 24px;
-                "
-              >
-                <div class="imp"><strong style="color: var(--orL)">23</strong>&nbsp; curated destinations</div>
-                <div class="imp"><strong style="color: var(--orL)">2</strong>&nbsp; routes: bus or cab</div>
-                <div class="imp"><strong style="color: var(--orL)">1</strong>&nbsp; confident weekly pick</div>
-              </div>
-            </div>
-
             <div class="fu" style="margin-bottom: 56px">
           <div class="slbl">★ Featured Product</div>
           <div
@@ -2359,6 +2118,44 @@
           </div>
 
           <div class="pg3">
+            <div class="pcard anim-prj" style="transition-delay: 0s;">
+              <div class="pthumb" style="background: linear-gradient(135deg, #eadfd8 0%, #e8d7d0 50%, #f5d7c5 100%);">
+                <div style="z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                  <div style="display: flex; gap: 8px; align-items: center">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--or)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16v16H4z" />
+                      <path d="M8 8h8M8 12h8M8 16h5" />
+                    </svg>
+                    <div style="background: rgba(139, 37, 0, 0.1); border: 1px solid rgba(139, 37, 0, 0.24); border-radius: 6px; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; color: var(--or);">
+                      12 Courses
+                    </div>
+                  </div>
+                  <div style="font-size: 0.68rem; color: var(--orL); letter-spacing: 0.1em; text-transform: uppercase;">
+                    AI · Evaluation · Automation
+                  </div>
+                </div>
+                <div class="pbadge" style="background: rgba(139, 37, 0, 0.08); border: 1px solid rgba(139, 37, 0, 0.2); color: var(--or);">
+                  Production Platform
+                </div>
+              </div>
+              <div style="padding: 20px">
+                <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 8px;">
+                  ArivuPro ExamApp
+                </h3>
+                <p style="color: var(--mut); font-size: 0.82rem; line-height: 1.55; margin-bottom: 14px;">
+                  Production AI platform for 12 supported professional courses
+                  (CA, CS, CMA, ACCA), using multi-LLM orchestration with
+                  automatic fallback routing, course-specific scoring guardrails
+                  and prompt execution rules, custom LLM observability, latency
+                  tracking, and error monitoring pipelines. Celery & Redis async
+                  background evaluation pipeline (90–120s response time).
+                </p>
+                <div>
+                  <span class="tn">Django REST</span><span class="tn">React</span><span class="tn">Celery</span><span class="tn">Redis</span><span class="tn">Claude</span><span class="tn">Gemini</span><span class="tn">Supabase</span>
+                </div>
+              </div>
+            </div>
+
                         <div class="pcard anim-prj" style="transition-delay: 0s;">
               <div
                 class="pthumb"
@@ -2707,44 +2504,6 @@
                       </div>
                     </div>
 
-            <div class="pcard anim-prj" style="transition-delay: 0.6s;">
-              <div class="pthumb" style="background: linear-gradient(135deg, #eadfd8 0%, #e8d7d0 50%, #f5d7c5 100%);">
-                <div style="z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;">
-                  <div style="display: flex; gap: 8px; align-items: center">
-                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--or)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M4 4h16v16H4z" />
-                      <path d="M8 8h8M8 12h8M8 16h5" />
-                    </svg>
-                    <div style="background: rgba(139, 37, 0, 0.1); border: 1px solid rgba(139, 37, 0, 0.24); border-radius: 6px; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; color: var(--or);">
-                      12 Courses
-                    </div>
-                  </div>
-                  <div style="font-size: 0.68rem; color: var(--orL); letter-spacing: 0.1em; text-transform: uppercase;">
-                    AI · Evaluation · Automation
-                  </div>
-                </div>
-                <div class="pbadge" style="background: rgba(139, 37, 0, 0.08); border: 1px solid rgba(139, 37, 0, 0.2); color: var(--or);">
-                  Production Platform
-                </div>
-              </div>
-              <div style="padding: 20px">
-                <h3 style="font-size: 1.05rem; font-weight: 800; margin-bottom: 8px;">
-                  ArivuPro ExamApp
-                </h3>
-                <p style="color: var(--mut); font-size: 0.82rem; line-height: 1.55; margin-bottom: 14px;">
-                  Production AI platform for 12 supported professional courses
-                  (CA, CS, CMA, ACCA), using multi-LLM orchestration with
-                  automatic fallback routing, course-specific scoring guardrails
-                  and prompt execution rules, custom LLM observability, latency
-                  tracking, and error monitoring pipelines. Celery & Redis async
-                  background evaluation pipeline (90–120s response time).
-                </p>
-                <div>
-                  <span class="tn">Django REST</span><span class="tn">React</span><span class="tn">Celery</span><span class="tn">Redis</span><span class="tn">Claude</span><span class="tn">Gemini</span><span class="tn">Supabase</span>
-                </div>
-              </div>
-            </div>
-
             <div
               class="anim-prj wide"
               style="
@@ -2843,7 +2602,7 @@
               AI & Agentic Systems
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Agentic Workflows (LangGraph)</span><span class="stag">Agentic RAG</span><span class="stag">Multi-LLM Orchestration</span><span class="stag">Custom LLM Observability</span><span class="stag">Guardrails</span><span class="stag">LangChain</span><span class="stag">ChromaDB</span><span class="stag">ResNet50</span><span class="stag">TensorFlow</span><span class="stag">Scikit-learn</span>
+              <span class="stag">Agentic Workflows (LangGraph)</span><span class="stag">Agentic RAG</span><span class="stag">LangSmith</span><span class="stag">Prompt Engineering</span><span class="stag">Multi-LLM Orchestration</span><span class="stag">Custom LLM Observability</span><span class="stag">Guardrails</span><span class="stag">LangChain</span><span class="stag">ChromaDB</span><span class="stag">ResNet50</span><span class="stag">TensorFlow</span><span class="stag">Scikit-learn</span>
             </div>
           </div>
           <div class="skcard anim-sk" style="transition-delay: 0.08s;">
@@ -2863,7 +2622,7 @@
               Backend & Async Infra
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Python</span><span class="stag">FastAPI</span><span class="stag">Django REST Framework</span><span class="stag">Celery</span><span class="stag">Redis</span><span class="stag">REST APIs</span><span class="stag">System Architecture</span>
+              <span class="stag">Python</span><span class="stag">FastAPI</span><span class="stag">Flask</span><span class="stag">Django REST Framework</span><span class="stag">Celery</span><span class="stag">Redis</span><span class="stag">REST APIs</span><span class="stag">System Architecture</span>
             </div>
           </div>
           <div class="skcard anim-sk" style="transition-delay: 0.16s;">
@@ -2906,49 +2665,6 @@
             </h4>
             <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
               <span class="stag">Docker</span><span class="stag">Railway</span><span class="stag">Vercel</span><span class="stag">Git/GitHub</span><span class="stag">ReportLab</span><span class="stag">Postman</span>
-            </div>
-          </div>
-          <div class="skcard anim-sk wide" style="display: none; transition-delay: 0.32s;">
-            <div class="skico">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--or)">
-                <circle cx="9" cy="21" r="1"/>
-                <circle cx="20" cy="21" r="1"/>
-                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
-              </svg>
-            </div>
-            <h4
-              style="
-                font-size: 0.90rem;
-                font-weight: 700;
-                margin-bottom: 16px;
-                letter-spacing: -0.01em;
-              "
-            >
-              E-Commerce & Retail AI
-            </h4>
-            <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Recommendation Systems</span><span class="stag">Sentiment Analysis</span><span class="stag">Visual Search</span><span class="stag">Customer Analytics</span><span class="stag">Churn Prediction</span><span class="stag">Amazon Seller Ops</span><span class="stag">Inventory Forecasting</span><span class="stag">Flipkart Marketplace</span><span class="stag">E-Commerce AI</span>
-            </div>
-          </div>
-          <div class="skcard anim-sk wide" style="display: none; transition-delay: 0.40s;">
-            <div class="skico">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--or)">
-                <circle cx="12" cy="12" r="3"/>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-              </svg>
-            </div>
-            <h4
-              style="
-                font-size: 0.90rem;
-                font-weight: 700;
-                margin-bottom: 16px;
-                letter-spacing: -0.01em;
-              "
-            >
-              Tools & Cloud
-            </h4>
-            <div style="display: flex; flex-wrap: wrap; align-content: flex-start;">
-              <span class="stag">Git/GitHub</span><span class="stag">Heroku</span><span class="stag">Jupyter</span><span class="stag">VS Code</span><span class="stag">Google Colab</span><span class="stag">R</span><span class="stag">Advanced Excel</span><span class="stag">Tailwind CSS</span><span class="stag">Docker</span><span class="stag">Railway</span><span class="stag">Vercel</span><span class="stag">Supabase S3</span><span class="stag">Feature Engineering</span>
             </div>
           </div>
         </div>
@@ -3025,7 +2741,7 @@
                         font-weight: 500;
                       "
                     >
-                      ArivuPro · Bangalore, Karnataka
+                      ArivuPro · Bangalore, Karnataka · Full-Time since Aug 2026 (Intern from May 2026)
                     </p>
                   </div>
                   <span
@@ -3053,9 +2769,11 @@
               "
             >
               <div class="bul">
-                Architected and shipped a production-grade AI exam evaluation
-                platform end-to-end using Django REST, React, Supabase S3
-                storage, Railway, and Vercel.
+                Architected and shipped a production AI exam evaluation platform
+                for 12 professional courses (CA, CS, CMA, ACCA), cutting grading
+                turnaround for a 50–60 student class from 3–7 days to ~20–25
+                minutes, using Django REST, React, Supabase S3 storage, Railway,
+                and Vercel.
               </div>
               <div class="bul">
                 Rebuilt the grading engine for 12 supported professional
@@ -3074,7 +2792,9 @@
               </div>
               <div class="bul">
                 Built custom LLM observability, latency tracking, and error
-                monitoring pipelines for production evaluation workflows.
+                monitoring pipelines for production evaluation workflows, with
+                LangSmith tracing for token latency, per-exam cost, and output
+                fidelity.
               </div>
               <div class="bul">
                 Built AI-powered practice-paper generation and downloadable PDF
@@ -3086,6 +2806,10 @@
                 time-limited answer-script storage, tiered rate limiting,
                 upload recovery, browser security policies, and duplicate-paper
                 safeguards.
+              </div>
+              <div class="bul">
+                Built a LangChain and LangGraph marketing agent that automates
+                content research, blog drafting, and blog analysis.
               </div>
               <div class="bul">
                 Built and deployed nine n8n automations across SEO, local
@@ -3390,8 +3114,8 @@
               <p
                 style="color: var(--mut); font-size: 0.82rem; line-height: 1.55"
               >
-                Consistently ranked top performer in MCA Semesters 1 & 2 with a
-                9.5 CGPA at Alliance University.
+                Completed MCA in Data Science at Alliance University with a
+                9.5 CGPA.
               </p>
             </div>
           </div>
@@ -3450,8 +3174,8 @@
             Let's Build Something <span class="gt">Impactful</span>
           </h2>
           <p class="sdesc" style="margin: 0 auto; text-align: center">
-            Open to full-time roles in AI/ML, E-commerce Tech, FashionTech &
-            Retail AI.
+            Open to AI Engineer roles — LLM systems, agentic workflows, RAG, and
+            AI automation.
           </p>
         </div>
 
